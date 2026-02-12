@@ -1,0 +1,6 @@
+{
+    "bands": ["PEASOC", "Warriors of Christ", "Fearful Flyers", "Ongar Road", "OSTINATO", "Phunky Monkeys", "Power Plant"],
+    "absent_bands": [7],
+    "votes_file": "data/tues_all_votes.txt",
+    "raw_input_file": "data/tues_raw_input.txt"
+}
